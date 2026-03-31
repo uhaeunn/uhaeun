@@ -1,16 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
 body {
-background-color: #bfc8d2;
+background-color: #e0eefe;
 padding: 30px;
 }
 
+.bold-text {
+    font-weight: bold;
+}
+
+.info-container {
+    font-family: "Noto Sans KR", sans-serif;
+    text-align: left;
+}
+
 .title-container h1 {
-    font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-    background-color: #91d0f0;
+    font-family: "Noto Sans KR", sans-serif;
+    background-color: #eaf0f4;
     border: 2px dashed navy;
     text-align: center;
 }
 
 .title-container h3, .title-container h4 {
+    font-family: "Noto Sans KR", sans-serif;
     text-align: right;
 }
 
@@ -23,7 +35,8 @@ padding: 30px;
 }
 
 .title-text {
-    background-color: beige;
+    font-family: "Noto Sans KR", sans-serif;
+    background-color: rgb(231, 245, 220);
     text-align: center;
     font-size: 25px;
     font-weight: 600;
@@ -31,9 +44,17 @@ padding: 30px;
 }
 
 .contact-container {
+    font-family: "Noto Sans KR", sans-serif;
     font-size: 20px;
-    font-style: italic;
-    padding: 0 15px;
+    padding: 0 20px 20px 20px;
+}
+
+.likes-container {
+    list-style-position: inside;
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 20px;
+    padding: 0 20px 20px 40px;
+    margin : 0
 }
 
 ul {
@@ -41,7 +62,7 @@ ul {
 }
 
 li {
-    list-style: circle;
+    list-style: disc;
 }
 
 a {
@@ -52,10 +73,16 @@ a {
     text-align: left;
 }
 
+.image-container {
+    text-align: center;
+}
 
-
-
-.image-container jpg {
-    width: 10;
+.image-container img {
+    width: 50px;
+    height: 50px;
     margin: 0 5px;
+}
+
+.github-image img{
+    border-radius: 50%;
 }
