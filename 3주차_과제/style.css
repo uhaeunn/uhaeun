@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+body {
+    font-family: "Noto Sans KR", sans-serif;
+    background-image: url(background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding: 0 0 0 0;
+    margin: 0;
+}
+
+header {
+    background-image: url(header_image.jpg);
+    padding: 0 0 0 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav {
+    display: flex;
+    gap: 17px;
+    padding: 0 20px 0 0 ;
+}
+
+header nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.header-text {
+    text-align: center;
+    color: white;
+    padding-left: 15px;
+}
+
+.home-pic {
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+    border: 5px solid rgb(113, 35, 35);
+}
+
+.home-container {
+    text-align: center;
+    color: black;
+    font-size: 25px;
+}
+
+.container {
+    background-color: rgb(245, 220, 242);
+    margin: 20px auto;
+    padding-bottom: 10px;
+    width: 600px;
+    border-radius: 15px;
+    box-shadow: 1px 2px 8px 4px rgba(0, 0, 0, 0.1); 
+}
+
+.title-text {
+    background-color: rgb(37, 52, 100);
+    color: white;
+    text-align: center;
+    padding: 5px 0 5px 10px;
+    border-radius: 15px;
+}
+
+.inner-container {
+    text-align: center;
+    font-size: 14px;
+    padding-bottom: 10px;
+    padding-top: 3.5px;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+
+.video-container {
+    width: 400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+main > section {
+    display : none
+}
+
+main > section:target {
+    display: block;
+    animation: fadeIn 0.5s;
+}
